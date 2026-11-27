@@ -1,33 +1,47 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html>
 <head>
-</title> Newssletter Signup </html>
-</hrad>
+    <title>Newsletter Signup</title>
+</head>
+
 <body>
-<h1> Newsletter sign up<h1>
-<form on submit - "return valid form () ">
-<label> Name </label>
-<input type = "text" id = "name">
-<br></br>
-<label>Email: </label>
-<input type = "text" id = "phone">
-<br> <br>
-<button type = "submit" Subcribe</buttton>
-</form>
-<script>
-function validateform(){
-let name=
-document.getelement by ID("name").value;let email
-document.getelement by ID("email").value;let
-phone=document.get element by id("phone").value;
-if(name==""||email=="||phone=="")
-{
-alert("plese full in all fields");
-return false;
-}
-alert("Newsletter Subcription successful !");
-return false;
-}
-</script>
+
+    <h1>Newsletter Sign Up</h1>
+
+    <form onsubmit="return validateform()">
+
+        <label>Name:</label>
+        <input type="text" id="name">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" id="email">
+        <br><br>
+
+        <label>Phone:</label>
+        <input type="text" id="phone">
+        <br><br>
+
+        <button type="submit">Subscribe</button>
+
+    </form>
+
+    <script>
+        function validateform() {
+
+            let name = document.getElementById("name").value;
+            let email = document.getElementById("email").value;
+            let phone = document.getElementById("phone").value;
+
+            if (name == "" || email == "" || phone == "") {
+                alert("Please fill in all fields");
+                return false;
+            }
+
+            alert("Newsletter Subscription successful!");
+            return false;
+        }
+    </script>
+
 </body>
 </html>
